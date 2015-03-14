@@ -12,3 +12,8 @@ http://kaayru.github.io/jquery-valideasy/
 
 http://uoziod.github.io/deep-checkbox/
 
+https://github.com/ralivue/jquery-notific8
+
+http://zhangwenli.com/jCorner/
+http://larsjung.de/jquery-qrcode/
+http://jquerymy.com/
