@@ -11,4 +11,7 @@ to read :+1: https://www.dionach.com/blog/cmsmap-%E2%80%93-a-simple-cms-vulnerab
 to read:
 https://developers.facebook.com/docs/messenger
 
+to buy these:
+https://leanpub.com/b/nodepatterns
+
 
