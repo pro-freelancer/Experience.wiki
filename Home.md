@@ -6,5 +6,5 @@ https://eee-computes.dpdcart.com/cart/deliver?purchase_id=5276041&salt=941b38d1c
 to read:
 http://www.codeproject.com/Tips/433399/PRG-Pattern-Post-Redirect-Get
 
-
+to read :+1: https://www.dionach.com/blog/cmsmap-%E2%80%93-a-simple-cms-vulnerability-scanner
 
