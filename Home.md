@@ -8,3 +8,7 @@ http://www.codeproject.com/Tips/433399/PRG-Pattern-Post-Redirect-Get
 
 to read :+1: https://www.dionach.com/blog/cmsmap-%E2%80%93-a-simple-cms-vulnerability-scanner
 
+to read:
+https://developers.facebook.com/docs/messenger
+
+
