@@ -13,3 +13,14 @@ two-way binding between the JavaScript code and the HTML template, as shown in
 The navigationmenu just refers to routes using hashbangs (#!). The following manual can help
 you use the HTML5 History API and allow correct indexing using search engine
 bots: http://docs.angularjs.org/guide/dev_guide.services.$location.
+
+First the module is initialized with the name from the template tempApp. The empty
+array after the module name can contain dependencies for the module. Then the
+module is configured using $routeProvider as a dependency, which is used to
+redirect a URI to a partial HTML template using a specific controller. The notation of
+the controllers has also significantly changed. They are now contained in the module
+as a property. While defining the controllers as a function in the global scope will
+still work fine, .controller is the recommended way of writing Angular modules.
+As before, the temp controller is still depending on $scope to be present inside
+the function.
+
