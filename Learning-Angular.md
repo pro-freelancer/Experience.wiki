@@ -8,3 +8,8 @@ the temperature is simply set to 17 and the manipulation done inside this contro
 gets synchronized to the template by Angular. The reverse is also true; when a variable
 is changed in the template, it also gets synced to the controller. Angular has added a
 two-way binding between the JavaScript code and the HTML template, as shown in
+
+### I was introduced to routes 
+The navigationmenu just refers to routes using hashbangs (#!). The following manual can help
+you use the HTML5 History API and allow correct indexing using search engine
+bots: http://docs.angularjs.org/guide/dev_guide.services.$location.
