@@ -24,3 +24,7 @@ still work fine, .controller is the recommended way of writing Angular modules.
 As before, the temp controller is still depending on $scope to be present inside
 the function.
 
+### I was introduced to filters
+There are several filters included with Angular, but it is simple to
+create your own filters.
+
