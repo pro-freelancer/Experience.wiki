@@ -1,3 +1,10 @@
 ### Expressions of angular
 http://docs.angularjs.org/guide/expression.
 
+The controller function is called with the $scope variable. This variable represents
+the scope the controller is responsible for. All properties of the $scope variable are
+magically bound to variables of the same name in the HTML template. As you can see,
+the temperature is simply set to 17 and the manipulation done inside this controller
+gets synchronized to the template by Angular. The reverse is also true; when a variable
+is changed in the template, it also gets synced to the controller. Angular has added a
+two-way binding between the JavaScript code and the HTML template, as shown in
