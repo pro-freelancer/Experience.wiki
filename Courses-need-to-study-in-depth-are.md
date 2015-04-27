@@ -1,0 +1,1 @@
+http://www.stern.nyu.edu/programs-admissions/full-time-mba/academics/course-index
