@@ -16,4 +16,6 @@ https://leanpub.com/b/nodepatterns
 
 to check this : http://www.browsersync.io/
 
+should read : http://durandaljs.com/documentation/Making-Durandal-Apps-SEO-Crawlable.html
 
+https://developers.google.com/webmasters/ajax-crawling/
