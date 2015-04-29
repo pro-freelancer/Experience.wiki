@@ -21,3 +21,5 @@ should read : http://durandaljs.com/documentation/Making-Durandal-Apps-SEO-Crawl
 https://developers.google.com/webmasters/ajax-crawling/
 
 https://www.cloudfair.net/
+
+http://www.feedthebot.com/robottxt.html
