@@ -23,3 +23,6 @@ https://developers.google.com/webmasters/ajax-crawling/
 https://www.cloudfair.net/
 
 http://www.feedthebot.com/robottxt.html
+
+alternative to codeschool.
+https://tutsplus.com/courses
