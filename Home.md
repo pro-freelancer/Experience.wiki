@@ -29,3 +29,4 @@ https://tutsplus.com/courses
 
 
 http://www.armagost.com/zaccordion/#examples
+http://codecanyon.net/item/accordion-slider-responsive-and-touch-accordion/full_screen_preview/140404?ref=beantownthemes
