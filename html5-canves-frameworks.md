@@ -1,3 +1,4 @@
+```
 CAAT
 EaselJS
 Fabric.js
@@ -7,4 +8,10 @@ Kinetic.js
 oCanvas
 Paper.js
 processing.js
+
+cakejs
+Doodle-js
+CanvasToolkit
+Mootools Canvas lib
+```
 
